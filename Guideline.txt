@@ -1,0 +1,192 @@
+Ferienprojekt
+
+https://chatgpt.com/share/69febf7c-0d58-832a-bbbe-801606b1d5a4
+Canvas tutorial - Web APIs | MDN
+https://developer.mozilla.org/en-US/docs/Web/API/Canvas_API/Tutorial
+Klar — hier ist eine saubere, zusammenhängende „Design-Notiz“ deines aktuellen Konzepts.
+
+---
+
+# 🎮 Spielkonzept – 1v1 Extraction Arena Shooter (JavaScript 2D Top-Down)
+
+## 🔁 Core Gameplay Loop
+
+### 1. Extraction Phase (Vorbereitung)
+
+* Spieler spawnt in einer gemeinsamen Lobby-/Zone
+* Dort kann er:
+
+  * Loot sammeln (Waffen-Karten, Chaos-Karten, Mods)
+  * Gold verdienen (PvE + kleine Events + Ressourcen)
+  * Builds vorbereiten
+* Risiko: Kann durch andere Spieler gestört werden (optional PvP-Zone)
+
+---
+
+### 2. Loadout Phase
+
+* Spieler wählt vor dem Match seine Karten:
+
+  * Waffen-Karten
+  * Mod-Karten
+  * Chaos-/Ability-Karten
+* Limit über:
+
+  * Kapazität / Energie-System / Slot-System
+* Zusätzlich:
+
+  * Safe Bag (max. ~3 Karten sicher, gehen nicht verloren)
+
+---
+
+### 3. 1v1 Arena Match
+
+* Best-of-3 Duell in kleiner Arena
+* Spieler kämpfen mit ihrem Loadout
+
+#### Sichtsystem:
+
+* Offenes Sichtfeld (keine komplette Fog-of-War)
+* Wände blockieren direkte Sicht
+* Optional:
+
+  * Gegner nur als „Ping/Schatten“ durch Wände
+  * Scope erweitert Sichtbereich (Sniper-Mechanik)
+
+---
+
+### 4. Ergebnis / Reward Phase
+
+#### Gewinner:
+
+* erhält:
+
+  * Gold
+  * Gegner-Karten (teilweise oder komplett)
+  * ggf. Bonus aus Risiko-Modus
+
+#### Verlierer:
+
+* verliert:
+
+  * einen Teil seiner Karten (Drop-System)
+  * ggf. alles außerhalb Safe Bag
+* Safe Bag Karten bleiben erhalten
+
+---
+
+### 5. Progression
+
+* Gold wird genutzt für:
+
+  * Trading Gebühren
+  * Versicherung von Karten
+  * Reparatur/Upgrade von Karten
+  * Marktplatzkäufe
+* Neue Karten entstehen durch:
+
+  * Extraction Loot
+  * PvP Wins
+  * Crafting / Fusion
+
+---
+
+# 💰 Economy System
+
+## Gold Quellen:
+
+* PvP (Risiko-1v1)
+* Extraction Zone (PvE / Ressourcen / Events)
+* Match Rewards
+
+## Gold Sinks:
+
+* Trading Gebühren
+* Versicherungen
+* Crafting / Fusion
+* Entry Fees für High-Risk Matches (optional)
+
+---
+
+# 🃏 Kartensystem
+
+## Kartentypen:
+
+* Waffen (Basis-Waffen)
+* Mods (Veränderungen: Bounce, Split, Reload etc.)
+* Utility (Smoke, Mines, Scans)
+* Chaos-Karten (starke Gameplay-Änderungen)
+* Passive Karten (Buffs)
+
+---
+
+## Karteneigenschaften:
+
+* Stackbar (unendlich theoretisch möglich)
+* Synergie-System (kombinierbar)
+* Diminishing Returns (optional für Balance)
+* Zustandssystem möglich (neu / benutzt / beschädigt)
+
+---
+
+## Safe Bag System:
+
+* Spieler kann ~3 Karten sichern
+* Diese gehen bei Verlust nicht verloren
+
+---
+
+# ⚔️ Matchmodi
+
+## 1. Risiko 1v1
+
+* Hauptmodus
+* Kartenverlust möglich
+* Gold + Loot als Belohnung
+* Gegnerdrop möglich
+
+## 2. Party Mode
+
+* Kein Risiko
+* Kein Lootverlust
+* Kein Gold
+* Nur Freunde / Training / Tests
+
+---
+
+# 🌍 Extraction Zone (optional aber empfohlen)
+
+* PvE + kleine PvP Begegnungen
+* Loot sammeln vor 1v1 Matches
+* Gold farmen
+* Builds vorbereiten
+* Einstiegssystem für neue Spieler
+
+---
+
+# 🧠 Design-Prinzipien
+
+* Risiko erzeugt Wert
+* Builds dürfen stark sein, aber sind verlustbehaftet
+* Matches sind kurz & intensiv (1v1 Best of 3)
+* Karten verändern Gameplay, nicht nur Zahlen
+* Economy ist PvP-zentriert, aber PvE-stabilisiert
+* Sichtsystem = fair + taktisch, nicht frustrierend
+
+---
+
+# 🎯 Zielgefühl des Spiels
+
+* „Ich gehe All-in mit meinem Build“
+* „Ich habe den Gegner outplayed und sein Setup gewonnen“
+* „Jeder Match fühlt sich wie ein Risiko an“
+* „Ich baue ständig neue verrückte Kombinationen“
+
+---
+
+Wenn du willst, kann ich dir als nächsten Schritt helfen:
+
+* ein erstes **Minimal-MVP Design (was du wirklich zuerst bauen solltest)**
+* oder eine **konkrete JavaScript/Canvas Architektur für das Spiel (Entities, Network, Combat, Cards)**
+
+https://chatgpt.com/share/6a0561d1-23d0-832c-b875-cda8933cf6e8
